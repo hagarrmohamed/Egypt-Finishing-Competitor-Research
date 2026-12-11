@@ -1,0 +1,5 @@
+data/shots-status*.json
+__pycache__/
+*.pyc
+e2e-shots/
+.DS_Store

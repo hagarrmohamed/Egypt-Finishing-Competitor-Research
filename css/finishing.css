@@ -1,0 +1,39 @@
+/* Finishing-market theme on top of the original styles.css. */
+:root {
+  --accent: #9a4f2c;
+  --accent-hover: #7f3f22;
+  --accent-soft: #f6ebe4;
+  --side: #1f1a16;
+  --side-text: #d6cdc4;
+  --side-active: #2f2722;
+  --bg: #f6f4f1;
+  --border: #e6e1db;
+  --border-strong: #d3ccc4;
+}
+.brand { border-bottom-color: #342b25; }
+.sidebar-foot { border-top-color: #342b25; }
+.nav a:hover { background: #2a231e; }
+.nav a.active { box-shadow: inset 3px 0 0 #e0a47c; }
+.nav-count:not(:empty) { background: #e0a47c; color: #1f1a16; }
+.chip { color: #7a3d20; }
+.topbar { background: rgba(246, 244, 241, .92); }
+.toast { border-left-color: #e0a47c; }
+
+/* Long names, Arabic copy and URLs never break the layout */
+.ad-comp, .comp-title h3, .mini-list a, .mini-list .link-btn, .cmp-item, .facts dd, td { overflow-wrap: anywhere; }
+.ad-hook { unicode-bidi: plaintext; }
+.mini-list .link-btn { flex: 1; min-width: 0; text-align: start; text-decoration: none; }
+.cmp-item.link-btn { font-weight: 400; text-decoration: none; color: var(--text); text-align: start; }
+.cmp-item.link-btn:hover { background: var(--accent-soft); }
+
+/* Keyword table */
+.kw-table { min-width: 980px; }
+.kw-table td:first-child { min-width: 160px; }
+.kw-table td:nth-child(5) { max-width: 260px; }
+.kw-table td:last-child .row-gap { flex-wrap: nowrap; }
+.kw-table .btn-sm { padding: 4px 8px; font-size: 12px; }
+
+details summary { cursor: pointer; }
+#research-summary { margin-top: 16px; }
+.ad-img { aspect-ratio: 3 / 4; }
+.preview-img { object-position: center top; }
